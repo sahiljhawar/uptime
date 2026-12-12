@@ -1,10 +1,6 @@
 {
   "https://sahiljhawar.github.io/": [
     {
-      "timestamp": "2026-08-13T11:35:02.696910",
-      "status": "up"
-    },
-    {
       "timestamp": "2026-08-13T12:30:47.638023",
       "status": "up"
     },
@@ -3998,15 +3994,15 @@
     },
     {
       "timestamp": "2026-12-11T11:03:31.830305",
+      "status": "up"
+    },
+    {
+      "timestamp": "2026-12-12T04:07:35.618326",
       "status": "up"
     }
   ],
   "https://thissitedoesnotexist.koj.co/": [
     {
-      "timestamp": "2026-08-13T11:35:02.696910",
-      "status": "down"
-    },
-    {
       "timestamp": "2026-08-13T12:30:47.638023",
       "status": "down"
     },
@@ -8000,6 +7996,10 @@
     },
     {
       "timestamp": "2026-12-11T11:03:31.830305",
+      "status": "down"
+    },
+    {
+      "timestamp": "2026-12-12T04:07:35.618326",
       "status": "down"
     }
   ]
